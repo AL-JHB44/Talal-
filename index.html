@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>طلال راشد المطيري</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Cairo', sans-serif;
+  background: #F5F3EF;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 28px;
+  width: 100%;
+  max-width: 420px;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.08);
+}
+
+/* Top strip */
+.card-top {
+  background: #0A0A0A;
+  padding: 36px 32px 48px;
+  text-align: center;
+  position: relative;
+}
+
+.card-top::after {
+  content: '';
+  position: absolute;
+  bottom: -1px; left: 0; right: 0;
+  height: 32px;
+  background: #fff;
+  border-radius: 32px 32px 0 0;
+}
+
+.avatar {
+  width: 88px; height: 88px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #C9A84C, #9A7A2E);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 2.2rem; font-weight: 900; color: #fff;
+  margin: 0 auto 16px;
+  border: 3px solid rgba(201,168,76,0.3);
+}
+
+.name {
+  font-size: 1.4rem; font-weight: 900; color: #fff;
+  margin-bottom: 6px; letter-spacing: 0.3px;
+}
+
+.job-title {
+  font-size: 0.75rem; color: #C9A84C;
+  letter-spacing: 2.5px; font-weight: 500;
+}
+
+/* Body */
+.card-body { padding: 8px 28px 28px; }
+
+.divider {
+  width: 40px; height: 2px;
+  background: linear-gradient(90deg, #C9A84C, #E8C97A);
+  border-radius: 2px;
+  margin: 0 auto 24px;
+}
+
+/* Contact items */
+.contact-item {
+  display: flex; align-items: center; gap: 14px;
+  padding: 13px 0;
+  border-bottom: 1px solid #F0EDE8;
+  text-decoration: none; color: inherit;
+  transition: all 0.2s ease;
+  border-radius: 10px;
+  padding-right: 4px;
+}
+.contact-item:last-of-type { border-bottom: none; }
+.contact-item:hover { background: #FAFAF8; padding-right: 12px; }
+
+.ci-icon {
+  width: 40px; height: 40px; border-radius: 12px;
+  background: #F5F3EF;
+  display: flex; align-items: center; justify-content: center;
+  color: #C9A84C; font-size: 0.9rem; flex-shrink: 0;
+}
+
+.ci-info { flex: 1; }
+.ci-label { font-size: 0.65rem; color: #aaa; letter-spacing: 1px; }
+.ci-value { font-size: 0.88rem; font-weight: 600; color: #1a1a1a; margin-top: 1px; }
+
+.ci-arrow { color: #ccc; font-size: 0.7rem; }
+
+/* Social */
+.social-section { margin-top: 22px; }
+.social-label {
+  font-size: 0.65rem; color: #bbb; letter-spacing: 2px;
+  text-align: center; margin-bottom: 14px;
+}
+.social-row {
+  display: flex; gap: 10px; justify-content: center;
+}
+.soc {
+  width: 44px; height: 44px; border-radius: 12px;
+  background: #F5F3EF;
+  display: flex; align-items: center; justify-content: center;
+  color: #555; font-size: 1rem; text-decoration: none;
+  transition: all 0.25s ease;
+}
+.soc:hover { transform: translateY(-3px); }
+.soc.wa:hover { background: #25D366; color: #fff; }
+.soc.ig:hover { background: linear-gradient(135deg,#f09433,#dc2743,#bc1888); color: #fff; }
+.soc.sc:hover { background: #FFFC00; color: #000; }
+.soc.tw:hover { background: #000; color: #fff; }
+.soc.tt:hover { background: #010101; color: #69C9D0; }
+
+/* CTA */
+.cta {
+  display: flex; gap: 10px; margin-top: 22px;
+}
+.cta-btn {
+  flex: 1; padding: 13px;
+  border-radius: 14px; text-decoration: none;
+  font-family: 'Cairo', sans-serif; font-size: 0.85rem; font-weight: 700;
+  text-align: center; display: flex; align-items: center; justify-content: center; gap: 7px;
+  transition: all 0.25s ease;
+}
+.cta-primary {
+  background: #0A0A0A; color: #fff;
+}
+.cta-primary:hover { background: #222; transform: translateY(-2px); }
+.cta-wa {
+  background: #25D366; color: #fff;
+}
+.cta-wa:hover { background: #1da851; transform: translateY(-2px); }
+
+/* Footer */
+.card-footer {
+  padding: 16px 28px;
+  border-top: 1px solid #F0EDE8;
+  text-align: center;
+}
+.card-footer p {
+  font-size: 0.7rem; color: #bbb; letter-spacing: 1px;
+}
+.card-footer span { color: #C9A84C; font-weight: 600; }
+</style>
+</head>
+<body>
+
+<div class="card">
+
+  <div class="card-top">
+    <div class="avatar">ط</div>
+    <div class="name">طلال راشد المطيري</div>
+    <div class="job-title">LUXURY REAL ESTATE CONSULTANT</div>
+  </div>
+
+  <div class="card-body">
+    <div class="divider"></div>
+
+    <a href="tel:+966557821943" class="contact-item">
+      <div class="ci-icon"><i class="fas fa-phone"></i></div>
+      <div class="ci-info">
+        <div class="ci-label">الجوال</div>
+        <div class="ci-value" style="direction:ltr">+966 99 999 9999</div>
+
+      </div>
+      <i class="fas fa-chevron-left ci-arrow"></i>
+    </a>
+
+    <a href="mailto:talal.realestate@example.com" class="contact-item">
+      <div class="ci-icon"><i class="fas fa-envelope"></i></div>
+      <div class="ci-info">
+        <div class="ci-label">البريد الإلكتروني</div>
+        <div class="ci-value">talal.realestate@example.com</div>
+      </div>
+      <i class="fas fa-chevron-left ci-arrow"></i>
+    </a>
+
+    <div class="contact-item" style="cursor:default">
+      <div class="ci-icon"><i class="fas fa-map-marker-alt"></i></div>
+      <div class="ci-info">
+        <div class="ci-label">الموقع</div>
+        <div class="ci-value">حفر الباطن — حي النخيل</div>
+      </div>
+    </div>
+
+    <div class="social-section">
+      <div class="social-label">تابعني على</div>
+      <div class="social-row">
+
+        <!-- WhatsApp -->
+        <a href="https://wa.me/966999999999" target="_blank" class="soc wa" title="واتساب">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        </a>
+
+        <!-- Instagram -->
+        <a href="https://instagram.com/talal_estate" target="_blank" class="soc ig" title="إنستقرام">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+        </a>
+
+        <!-- Snapchat -->
+        <a href="https://snapchat.com/add/talal.re" target="_blank" class="soc sc" title="سناب شات">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12.206.793c.99 0 4.347.276 5.93 3.821.529 1.193.403 3.219.299 4.847l-.003.06c-.012.18-.022.345-.03.51.075.045.203.09.401.09.3-.016.659-.12 1.033-.301.165-.088.344-.104.464-.104.182 0 .359.029.509.09.45.149.734.479.734.838.015.449-.39.839-1.213 1.168-.089.029-.209.075-.344.119-.45.135-1.139.36-1.333.81-.09.224-.061.524.12.868l.015.015c.06.136 1.526 3.475 4.791 4.014.255.044.435.27.42.509 0 .075-.015.149-.045.225-.24.569-1.273.988-3.146 1.271-.059.091-.12.375-.164.57-.029.179-.074.36-.134.553-.076.271-.27.405-.555.405h-.03c-.135 0-.313-.031-.538-.074-.36-.075-.765-.135-1.273-.135-.3 0-.599.015-.913.074-.6.104-1.123.464-1.723.884-.853.599-1.826 1.288-3.294 1.288-.06 0-.119-.015-.18-.015h-.149c-1.468 0-2.427-.675-3.279-1.288-.599-.42-1.107-.779-1.707-.884-.314-.045-.629-.074-.928-.074-.54 0-.958.089-1.272.149-.211.043-.391.074-.54.074-.374 0-.523-.224-.583-.42-.061-.192-.09-.389-.135-.567-.046-.181-.105-.494-.166-.57-1.918-.222-2.95-.642-3.189-1.226-.031-.075-.046-.15-.046-.225-.015-.243.165-.465.42-.509 3.264-.54 4.73-3.879 4.791-4.02l.016-.029c.18-.345.224-.645.119-.869-.195-.434-.884-.658-1.332-.809-.121-.029-.24-.074-.346-.119-1.107-.435-1.257-.93-1.197-1.273.09-.479.674-.793 1.168-.793.146 0 .27.029.383.074.42.194.789.3 1.104.3.234 0 .384-.06.465-.105l-.046-.569c-.098-1.626-.225-3.651.307-4.837C7.392 1.077 10.739.807 11.723.807l.419-.015h.044z"/></svg>
+        </a>
+
+        <!-- X (Twitter) -->
+        <a href="https://x.com/talal_estate" target="_blank" class="soc tw" title="تويتر X">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.748l7.73-8.835L1.254 2.25H8.08l4.26 5.632L18.244 2.25zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        </a>
+
+        <!-- TikTok -->
+        <a href="https://tiktok.com/@talal_estate" target="_blank" class="soc tt" title="تيك توك">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V9.03a8.16 8.16 0 004.77 1.52V7.1a4.85 4.85 0 01-1-.41z"/></svg>
+        </a>
+
+      </div>
+    </div>
+
+    <div class="cta">
+      <a href="tel:+966999999999" class="cta-btn cta-primary">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+        اتصل
+      </a>
+      <a href="https://wa.me/966999999999" target="_blank" class="cta-btn cta-wa">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        واتساب
+      </a>
+    </div>
+  </div>
+
+  <div class="card-footer">
+    <p>مستشار عقاري فاخر — <span>حفر الباطن</span></p>
+  </div>
+
+</div>
+
+</body>
+</html>
